@@ -1,0 +1,23 @@
+# downloaded data and some of the processing
+26495
+29375
+TYC2_spec*
+TYC2_evt.fits
+merged
+chains
+keck
+# tessilator
+contaminants
+fits
+logging
+lc
+pg
+plots
+results
+shuf_plots
+temp_results
+tessilator
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+# other
+.DS_Store
