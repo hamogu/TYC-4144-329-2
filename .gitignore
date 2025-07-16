@@ -21,3 +21,5 @@ tessilator
 .ipynb_checkpoints
 # other
 .DS_Store
+# latex
+latex
