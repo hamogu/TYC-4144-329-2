@@ -1,0 +1,178 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Stylish Article
+% LaTeX Template
+% Version 2.1 (1/10/15)
+%
+% This template has been downloaded from:
+% http://www.LaTeXTemplates.com
+%
+% Original author:
+% Mathias Legrand (legrand.mathias@gmail.com) 
+% With extensive modifications by:
+% Vel (vel@latextemplates.com)
+%
+% License:
+% CC BY-NC-SA 3.0 (http://creativecommons.org/licenses/by-nc-sa/3.0/)
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%----------------------------------------------------------------------------------------
+%	PACKAGES AND OTHER DOCUMENT CONFIGURATIONS
+%----------------------------------------------------------------------------------------
+
+\documentclass[fleqn,11pt]{SelfArx} % Document font size and equations flushed left
+
+\usepackage[english]{babel} % Specify a different language here - english by default
+
+\usepackage{natbib}
+\include{moritz}
+
+
+%----------------------------------------------------------------------------------------
+%	COLUMNS
+%----------------------------------------------------------------------------------------
+
+\setlength{\columnsep}{0.55cm} % Distance between the two columns of text
+\setlength{\fboxrule}{0.75pt} % Width of the border around the abstract
+
+%----------------------------------------------------------------------------------------
+%	COLORS
+%----------------------------------------------------------------------------------------
+
+\definecolor{color1}{RGB}{0,0,90} % Color of the article title and sections
+\definecolor{color2}{RGB}{0,20,20} % Color of the boxes behind the abstract and headings
+
+%----------------------------------------------------------------------------------------
+%	HYPERLINKS
+%----------------------------------------------------------------------------------------
+
+\usepackage{hyperref} % Required for hyperlinks
+\hypersetup{hidelinks,colorlinks,breaklinks=true,urlcolor=color2,citecolor=color1,linkcolor=color1,bookmarksopen=false,pdftitle={Title},pdfauthor={Author}}
+
+%----------------------------------------------------------------------------------------
+%	ARTICLE INFORMATION
+%----------------------------------------------------------------------------------------
+
+\JournalInfo{SMA proposal} % Journal information
+%\Archive{Additional note} % Additional notes (e.g. copyright, DOI, review/research article)
+
+\PaperTitle{What's left when a binary star merges?} % Article title
+\Archive{}
+
+\Authors{Hans Moritz G\"unther, Carl Melis, and David Wilner}
+%\affiliation{*\textbf{Corresponding author}: hgunther@mit.edu} % Corresponding author
+
+\Keywords{} % Keywords - if you don't want any simply remove all the text between the curly brackets
+\newcommand{\keywordname}{Keywords} % Defines the keywords heading name
+
+%----------------------------------------------------------------------------------------
+%	ABSTRACT
+%----------------------------------------------------------------------------------------
+
+% HMG: TBD: Shorten planet part and talk more about stellar activity in general to match the priorities in the text below
+
+\Abstract{
+A large fraction of all stars in the universe are in binary or multiple systems, and those systems can have markedly different evolutionary pathways than single stars. When the primary of a close binary system evolves off the main sequence, it expands and may interact with the later-type longer-lived companion. The primary can strip the secondary, accrete mass through a disk, and merge with the stellar core of the secondary.
+
+We propose to observe TYC 4144-329-2, a suspected stellar remnant of such a merger, to detect the disk in the sub-mm. TYC-4144-329-2 has a massive IR excess, is located at only 384~pc, and well-studied from X-ray to the IR. A detection or upper limit in the sub-mm will constrain the outer radius of the disk and its mass, which in turn sets limits on the mass and orbits of the secondary before it was accreted.
+
+This proposal also serves as a pathfinder experiment. If TYC~4144-329-2 turns out to be bright enough, we will propose for SMA observations in the future to spatially resolve the disk.
+}
+
+% ALMA or SM for any of the other targets in the list?
+
+
+\begin{document}
+
+\flushbottom % Makes all text pages the same height
+
+\maketitle % Print the title and abstract box
+
+%\tableofcontents % Print the contents section
+
+\thispagestyle{empty} % Removes page numbering from the first page
+
+%----------------------------------------------------------------------------------------
+%	ARTICLE CONTENTS
+%----------------------------------------------------------------------------------------
+
+\section{Science justification}
+One third of all stars are in binary or multiple systems \citep{Raghavan+2010}.
+If the components of a binary or multiple system are close enough to interact in some way, they can go through very different evolutionary pathways than single stars do. 
+Many aspects of interacting binaries are subject to intense study, e.g.\ LIGO detections of neutron star or black hole mergers. However, stellar mergers can also happen in non-degenerate binary stars if they are in a close orbit. Given the high incidence of binaries, understanding stellar binary mergers is important for a significant fraction of all stars in the universe and also limits the number of systems available for interaction in later stages (neutron stars, black holes).
+While many details remain unclear, recent simulations and observations suggest the scenario sketched in Fig.~\ref{fig:naturesketch} \citep{2020Natur.587..387H}: For the common case where the primary and the secondary star in the system have different masses, the primary will evolve off the main-sequence (MS) first. As it ascends the giant branch, it expands and causes its close companion to spiral in (panel \textbf{a} in Fig.~\ref{fig:naturesketch}) and to transfer mass into a disk around the primary (\textbf{b}). The core of the companion merges with the primary (\textbf{c}) but some of the disk survives for a few thousand years. From that disk, jets and outflows might emerge (\textbf{d} and \textbf{e}). During the disk phase, the star is inflated, but it does accrete angular momentum from the disk. When accretion stops and the disk disperses, the star contracts again and spins up. As it rotates faster and faster, it develops a convective envelope and begins to drive a solar-type dynamo with high X-ray luminosity and strong chromospheric activity; stars of this type are called ``FK Com'' stars. In many respects they resemble young stars with their disks, outflows, and magnetic activity and it is often not easy to decide if a particular object is a pre-main sequence star or a post-main sequence merger remnant \citep[see, e.g. the discussion in ][to make this decision for BP Psc]{2010ApJ...719L..65K}.
+
+\begin{figure*}[htbp]
+\begin{center}
+\includegraphics[angle=-90,width=.8\textwidth]{nature_sketch}
+\caption{Possible pathway to form a disk by consuming a close companion as illustrated in \citet{2020Natur.587..387H}: As the primary star (red) evolves off the main-sequence, it expands, and drags in the companion (a, top view). The primary overflows its Roche lobe, but the companion cannot hold the mass, instead passing it through the Lagrange point L2 (b - top view). The companion falls into the primary, and the mass around L2 is shaped into a disk (c - side view). In TYC 2597-735-1 this leads to a bipolar outflow (d) which eventually shocks into the surrounding ISM (e).}
+\label{fig:naturesketch}
+\end{center}
+\end{figure*}
+
+Because the disk phase lasts only a few thousand years and objects are often embedded in material ejected in the merger process \citep[e.g.][]{2014AJ....147...11M,2015AJ....149...17L}, only very few stars are available for detailed studies of the central object \citep{2020RNAAS...4..238M}. The best known examples are TYC 4144-329-2 \citep{2009ApJ...696.1964M}, the target of this proposal; HD 233517 \citep{2003ApJ...582.1032J}; BP Psc \citep{Zuckerman_2008}, which is close, but the central star is embedded; and TYC 2597-735-1 \citep{2020Natur.587..387H} which is surrounded by a blue ring nebula formed by shocks between the outflow and the ISM.
+
+In many respects, the accretion disk of the stellar merger resembles the protoplanetary disks around young stars: It is bright in the IR, mass is moving through the disk, accretion proceeds from the disk onto the star, and some stars of this type drive powerful outflows similar to the jets seen in proto-stars.
+There are, however, also important differences as the disk in stellar merger remnants is not accreted from the primordial material of the star-forming cloud, but instead from material stripped from the companion star and mass isn't added from the outside, but all flows through the Lagrange point between the two stars.
+
+
+\subsection{Our target TYC 4144-329-2}
+In this proposal, we target TYC~4144-329-2. It is located at a GAIA distance of only $384\pm0.4$~pc \citep{2016A&A...595A...1G,2023A&A...674A...1G} and it has a wide (5.5~arcsec) binary companion (TYC 4144-329-1), TYC 4144-329-1 was not involved in the merger and can be used to age-date the system to about 2.4~Gyr. The system is well-studied from X-ray to the IR \citep[][Günther et al.\ in prep.]{2009ApJ...696.1964M}. In the past, this system was likely a hierarchical multiple system, where the primary (TYC 4144-329-2) had a close secondary companion that merged with it, while the wide binary companion (TYC 4144-329-1) was in a wide orbit and did not interact.
+Today, TYC 4144-329-2 is a giant with a stellar radius of $R=2.6\pm0.3$~R$_\odot$ and a luminosity of $L=15\pm4$~L$_\odot$. It is surrounded by a disk with an IR excess that reaches out to at least $160~\mu m$ (Figure~\ref{fig:SED}) and re-radiates about 17\% of the stellar luminosity \citep{2009ApJ...696.1964M}, indicating that the disk is relatively massive and must be thick or flared in order to intercept that much radiation from the central star.
+
+\subsection{The disk around TYC 4144-329-2}
+In optical lightcurves, we see irregular variability on time scales of days to years, indicating variable absorbing column densities, so it is likely that the disk is at an intermediate inclination, where the line-of-sight to the central star passes through the upper layers of the disk. A three-year drop in the optical brightness from 2014-2017 points to disk structure (e.g.\ a warp) at around 6~au (Günther et al., in prep.).
+
+While TYC 4144-329-1 and TYC 4144-329-2 are unresolved in WISE, IRAS, and Herschel/PACS, we have good evidence to assign the IR excess solely to TYC 4144-329-2: The system is resolved in 2MASS and by \citet{2009ApJ...696.1964M} in the $L$ and $M_s$ bands, and the IR excess is only seen in TYC 4144-329-2. GALEX data shows variability (from accretion or time-variable extinction) between observing epochs only in TYC~4144-329-2, and \citet{2009ApJ...696.1964M} also found $J$ band variability only in TYC~4144-329-2. So, it is TYC 4144-329-2 that is surrounded by a disk and the inner disk structure changes with time, causing addition extinction or changes in the accretion rate, while TYC 4144-329-1 is evolving like a single star, unaffected by the merger process that shaped TYC 4144-329-2 as we see it today. Thus, this proposal targets only TYC 4144-329-2.
+
+
+\begin{figure*}
+\begin{center}
+\includegraphics[width=0.6\textwidth]{TYC-4144-329-2_SED}
+\caption{Spectral energy distribution (SED) of TYC 4144-329-2. The models (one stellar spectrum and two blackbody components at 1200~K and 120~K) from \citet{2009ApJ...696.1964M} are overplotted, though they overpredict the flux at longer wavelengths that were not available at the time. Either way, it is obvious that TYC 4144-329-2 has a large IR excess, no obvious gaps in the disk, strong PAH feature in the mid-IR and is possibly time variable even in the near-mid IR.
+The available data does not yet constrain the outer radius of the disk. A detection or upper limit in the sub-mm will constrain the outer radius of the disk and its mass, which in turn sets limits on the mass and orbits of the secondary before it was accreted.}
+\label{fig:SED}
+\end{center}
+\end{figure*}
+
+
+\citet{2009ApJ...696.1964M} fit the SED with a disk model of two components at 1200~K and 120~K (Figure~\ref{fig:SED}), but that model somewhat overpredicts the flux at longer wavelengths based on newer WISE, Spitzer/IRS and Herschel data. For the stellar parameters of TYC 4144-329-2, dust at 120~K would be located around 20-30~au, but cooler material further out could exist. The disks in young stars accrete material from a surrounding cloud, but in contrast to that, the disk around TYC 4144-329-2 is formed from the material of the companion star or materrial ejected from the primary. For the companion to interact when the primary expands to a giant star, it must have been in a close orbit, much less than the 30~au where the 120~K dust is located. So, the existing data already suggests that some material has migrated outwards. \textbf{A detection or upper limit in the sub-mm will constrain the outer radius of the disk.}
+The disk is optically thick in the IR, so we cannot use the IR flux to constrain the disk mass.
+%Since \citet{2009ApJ...696.1964M} published their paper, the target has also been observed with Spitzer/IRS and SphereX. For this proposal, we studied the Spitzer/IRS spectrum and looked that the SphereX data available to us at this early phase. Those spectra provide more details in the IR, but they do not extend to longer wavelengths than Figure~\ref{fig:SED}.
+
+\subsection{The disk mass as a measure of the progenitor mass}
+If the disk is formed from the material of the companion star, the disk mass provides a lower limit to the mass of the companion, and thus to the progenitor system. So far, the only limit we have on the progenitor comes from optical spectroscopy of TYC 4144-329-2, which lacks Li absorption lines \citep{2009ApJ...696.1964M}. So, the material accreted so far must have come from an object massive enough to have burned all its Li at age 2.4~Gyr, i.e.\ heavier than a brown dwarf.
+
+
+\textbf{Our goal in this proposal is to measure the sub-mm flux of TYC 4144-329-2 to constrain the disk mass to set limits on the mass of the progenitor object. If the target turns out to be bright enough in the sub-mm, we will follow up with a proposal to resolve the disk to determine its shape and structure.}
+
+\subsection{Importance to astronomy}
+A large fraction of all stars in the universe are in binary or multiple systems and we have observational evidence that post-main sequence stars interact through disk accretion up to a merger of stellar cores. This significantly changes the evolutionary pathway leading to more massive remnants than expected from a population of single stars.
+
+We want to understand that post-merger phase of these objects and constrain pre-merger parameters by measuring the sub-mm flux disk around TYC 4144-329-2 to derive the disk mass and outer radius.
+
+\section{Technical justification}
+The goal is to obtain high resolution millimeter photometry of TYC4144-329-2. This target is located at RA 10:23, Dec +61:36, which is poorly placed for the summer semester but is accessible for a few hours towards the end. We request 2 hours on-source in the COM configuration to measure the total flux at 1.3~mm. For pwv $< 4$mm weather conditions, this request will provide an expected continuum rms of about 0.7 mJy/beam in a $\approx3''$ beam, according to the Beam Calculator/Sensitivity Estimator tool. Adopting the standard \citet{Beckwith+1990}
+%Beckwith et al. (1990)
+assumptions for dust emission that apply to protoplanetary disks, this continuum rms will provide a disk dust mass sensitivity of about 3 Earth masses (at $3\sigma$). The proposed SMA observations will also include the CO J=2-1 line in the observed band; if the analogy to pre-main-sequence systems holds and the disk is large enough, then a detection of this line would be a major bonus and provide kinematic information.
+
+%------------------------------------------------
+%\phantomsection
+%\section*{Acknowledgments} % The \section*{} command stops section numbering
+
+%\addcontentsline{toc}{section}{Acknowledgments} % Adds this section to the table of contents
+
+%So long and thanks for all the fish.
+
+%----------------------------------------------------------------------------------------
+%	REFERENCE LIST
+%----------------------------------------------------------------------------------------
+\onecolumn
+\phantomsection
+\bibliographystyle{../../latex/aasjournalv7}
+\setlength\bibsep{0pt}
+\bibliography{../../latex/bib}{}
+
+%----------------------------------------------------------------------------------------
+
+\end{document}
