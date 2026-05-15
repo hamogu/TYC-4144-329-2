@@ -216,7 +216,7 @@ class MinimalMarkdownConverter(object):
             # empty cell - make new paragraph in text
             return '\n'
 
-        header = re.compile('\s*#+\s*')
+        header = re.compile(r"\s*#+\s*")
         out = []
         for line in text:
             match = header.match(line)
