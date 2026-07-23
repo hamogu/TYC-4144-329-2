@@ -1,0 +1,14 @@
+&star_job
+/ ! end of star_job namelist
+
+&eos
+/ ! end of eos namelist
+
+&kap
+  use_Type2_opacities = .true.
+  Zbase = 0.014
+/ ! end of kap namelist
+
+&controls
+    initial_mass = 1.0
+/ ! end of controls namelist
