@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/1180073522.svg)](https://doi.org/10.5281/zenodo.21512064)
+
 Reproduce paper on TYC 4144-329-2
 =================================
 This repository contains data and code to reproduce the out paper on TYC 4144-329-1 and TYC 4144-329-2.
