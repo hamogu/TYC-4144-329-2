@@ -1,0 +1,80 @@
+# This CITATION.cff file was generated with cffinit.
+# Visit https://bit.ly/cffinit to generate yours today!
+
+cff-version: 1.2.0
+title: Data for 'Stellar activity in a post-merger Giant star'"
+message: >-
+  Please cite this software using the metadata from
+  "preferred-citation".
+type: software
+authors:
+  - given-names: Hans Moritz
+    family-names: Günther
+    email: hgunther@mit.edu
+    affiliation: >-
+      MIT Kavli Institute for Astrophysics and Space
+      Research
+    orcid: 'https://orcid.org/0000-0003-4243-2840'
+  - given-names: Carl
+    family-names: Melis
+    orcid: 'https://orcid.org/0000-0001-9834-7579'
+    affiliation: >-
+      Department of Astronomy & Astrophysics, University of
+      California San Diego
+    email: cmelis@ucsd.edu
+  - orcid: 'https://orcid.org/0000-0002-9632-6106'
+    given-names: Ken J.
+    family-names: Shen
+    affiliation: >-
+      Department of Astronomy and Theoretical Astrophysics
+      Center, University of California
+    email: kenshen@astro.berkeley.edu
+  - given-names: Eric G.
+    family-names: Blackman
+    affiliation: >-
+      Department of Physics and Astronomy, University of
+      Rochester
+    orcid: 'https://orcid.org/0000-0002-9405-8435'
+    email: blackman@pas.rochester.edu
+  - affiliation: >-
+      University of Florida, Department of Astronomy, Bryant
+      Space Science Center
+    given-names: Keri
+    family-names: Hoadley
+    orcid: 'https://orcid.org/0000-0002-8636-3309'
+    email: khoadley@ufl.edu
+  - orcid: 'https://orcid.org/0000-0002-5094-2245'
+    given-names: Christian P.
+    family-names: Schneider
+    email: 'astro@pcschneider.eu}'
+    affiliation: >-
+      Christian-Albrechts-Universität zu Kiel, Institut für
+      Theoretische Physik und Astrophysik
+repository-code: 'https://github.com/hamogu/TYC-4144-329-2'
+abstract: >
+  This repository contains code and data to reproduce a
+  paper on TYC 4144-329-2 titled "Stellar activity in a
+  post-merger Giant star" by Günther et al.
+
+
+  The basic idea is that `article.ipynb` contains all the
+  steps needed to generate the paper. Some analysis steps
+  were done interactively or need other programs. This is
+  explained in the notebook. 
+
+
+  The repository also contains some of the data files that
+  are needed to run this code. Data that is available from
+  public archives (e.g., Chandra, TESS) can be downloaded
+  from those archives. The relevant DOIs are given in the
+  article text (which is included in the notebook
+  `article.ipynb`).
+keywords:
+  - Chandra
+  - X-ray astronomy
+  - GALEX
+  - TESS
+  - giant star
+  - stellar evolution
+  - stellar activity
+license: GPL-3.0-or-later
